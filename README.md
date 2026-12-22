@@ -1,3 +1,9 @@
+## Interactive portfolio demo
+
+[**Interactive adaptation — open in browser**](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml)
+
+This is a browser-only, synthetic-data demonstration of the project concept. It is not a deployment of the original backend, database or model. [View the complete project library](https://smriti2303.github.io/smriti-portfolio/#all).
+
 # 🚀 Python YAML Student Filter Project
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg) ![YAML](https://img.shields.io/badge/YAML-✔-yellow)
