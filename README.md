@@ -70,7 +70,7 @@ This project demonstrates how to use **Python and PyYAML** to read structured da
 ## ⚙️ **Installation & Setup**
 1️⃣ **Clone the Repository**  
 ```sh
-git clone https://github.com/yourusername/Python-YAML-Project.git
+git clone https://github.com/Smriti2303/Python-YAML-Project.git
 cd Python-YAML-Project
 ```
 
@@ -131,7 +131,16 @@ Feel free to fork this repository, improve the project, and create pull requests
 ---
 
 ## 📬 **Connect With Me**
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-informational?style=for-the-badge&logo=github)](https://github.com/yourusername)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yourprofile)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-informational?style=for-the-badge&logo=github)](https://github.com/Smriti2303)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/smriti-mahajan-a22315256/)
 
 ---
+
+
+## Interactive acceptance walkthrough
+
+[Open the live workbench](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=yaml) · [Run the portfolio's live QA checks](https://smriti2303.github.io/smriti-portfolio/qa/index.html)
+
+Validate student records, filter by valid GPA thresholds and clear old results when an input changes.
+
+The browser workbench uses synthetic data and simulates the listed workflows; it does not connect to production services or perform real transactions. Run `node --test workbench/test.cjs` to verify the shared local data-processing engine.
